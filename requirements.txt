@@ -1,0 +1,4 @@
+websocket-client
+sounddevice
+numpy
+python-dotenv
